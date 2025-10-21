@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+    body {
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Epilogue';
+    }
+
+    .start {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .nav span {
+      cursor: pointer;
+    }
+
+    .nav img {
+      margin-left: 5px;
+    }
+
+    .auth {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .auth button {
+      padding: 8px 20px;
+      border: 1px solid black;
+      background: transparent;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .final {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-left: 90px;
+      padding: 40px;
+    }
+
+    .make {
+      max-width: 400px;
+    }
+
+    .make h1 {
+      font-size: 60px;
+      margin-bottom: 70px;
+    }
+
+    .make button {
+      margin-top: 60px;
+      padding: 20px 30px;
+      font-size: 16px;
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .clients {
+      display: flex;
+      gap: 40px;
+      margin-top: 50px;
+      margin-right: 40px;
+    }
+
+    .clients img {
+      height: 20px;
+      margin-top: 90px;
+    }
+
+    .hero {
+      margin-right: 100px;
+      height: 700px;
+    }
+  </style>
+</head>
+<body>
+  <header class="start">
+    <div class="left">  
+    <img src="/images/logo.svg" alt="Logo">
+    <nav class="nav">
+      <div><span>Features</span><img src="/images/icon-arrow-up.svg" alt=""></div>
+      <div><span>Company</span><img src="/images/icon-arrow-up.svg" alt=""></div>
+      <span>Careers</span>
+      <span>About</span>
+    </nav>
+  </div>
+    <div class="auth">
+      <span>Login</span>
+      <button>Register</button>
+    </div>
+  </header>
+
+  <main class="final">
+    <section class="make">
+      <h1>Make remote work</h1>
+      <span>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</span>
+      <br>
+      <button>Learn more</button>
+      <div class="clients">
+        <img src="/images/client-databiz.svg" alt="Databiz">
+        <img src="/images/client-audiophile.svg" alt="Audiophile">
+        <img src="/images/client-meet.svg" alt="Meet">
+        <img src="/images/client-maker.svg" alt="Maker">
+      </div>
+    </section>
+    <img src="/images/image-hero-desktop.png" alt="Hero" class="hero">
+  </main>
+</body>
+</html>
